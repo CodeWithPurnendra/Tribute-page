@@ -31,4 +31,5 @@ It serves as a small web development project to practice front-end design while 
 
 1. Clone this repository:  
    ```bash
-   git clone https://github.com/CodeWithPurnendra/jensen-huang-tribute-page.git
+   git clone https://github.com/CodeWithPurnendra/Tribute-page.git
+   ```
